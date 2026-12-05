@@ -1,0 +1,7 @@
+login_failed = "用户名或密码不正确。"
+note_exists = "创建失败，已有同名笔记。"
+note_not_found = "找不到这篇笔记。"
+invalid_note_title = "笔记标题含有非法字符。"
+attachment_exists = "上传失败，已有同名附件。"
+attachment_not_found = "找不到这个附件。"
+invalid_attachment_filename = "文件名含有非法字符。"

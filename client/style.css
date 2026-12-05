@@ -1,0 +1,31 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+@layer base {
+    body {
+        --theme-brand: 46 107 79;
+        --theme-background: 250 247 242;
+        --theme-background-elevated: 255 255 255;
+        --theme-text: 31 41 35;
+        --theme-text-muted: 107 116 110;
+        --theme-text-very-muted: 163 172 165;
+        --theme-shadow: 233 228 220;
+        --theme-border: 231 226 219;
+    }
+
+    body.dark {
+        --theme-brand: 110 168 139;
+        --theme-background: 28 34 30;
+        --theme-background-elevated: 40 48 43;
+        --theme-text: 233 236 231;
+        --theme-text-muted: 158 168 160;
+        --theme-text-very-muted: 110 120 112;
+        --theme-shadow: none;
+        --theme-border: 58 68 61;
+    }
+
+    body {
+        -webkit-tap-highlight-color: transparent;
+    }
+}
